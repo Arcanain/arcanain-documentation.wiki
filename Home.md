@@ -4,4 +4,12 @@ Welcome to the arcanain wiki!
 
 ## C/C++
 
+## Python
+
+## Linux
+
+## Git/Github
+
+## Docker
+
 ## Device
