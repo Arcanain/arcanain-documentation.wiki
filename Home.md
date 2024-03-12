@@ -13,4 +13,4 @@ Welcome to the arcanain wiki!
 ## Docker
 
 ## Device
-・[](https://github.com/Arcanain/arcanain-documentation/wiki/IMU-GNSS-Lidar-Camera%E3%81%AE%E6%A6%82%E8%A6%81)
+・[IMU GNSS Lidar Cameraの概要](https://github.com/Arcanain/arcanain-documentation/wiki/IMU-GNSS-Lidar-Camera%E3%81%AE%E6%A6%82%E8%A6%81)
