@@ -1,7 +1,6 @@
 Welcome to the arcanain wiki!
 
 ## ROS/ROS2
-・[testpage](https://github.com/Arcanain/arcanain-documentation/wiki/Home/testpage)
 
 ## C/C++
 
@@ -14,4 +13,4 @@ Welcome to the arcanain wiki!
 ## Docker
 
 ## Device
-・[](https://github.com/Arcanain/arcanain-documentation/wiki/Home/testpage)
+・[](https://github.com/Arcanain/arcanain-documentation/wiki/IMU-GNSS-Lidar-Camera%E3%81%AE%E6%A6%82%E8%A6%81)
