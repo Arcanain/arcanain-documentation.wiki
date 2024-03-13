@@ -1,8 +1,12 @@
 ## IMUの動作確認手順（ROS2 Humble）
 ### (1) Build
-[wit_node](https://github.com/fateshelled/wit_node)にアクセスし、**for Humble**内のコードを上から順に実行しbuildする
+[wit_node](https://github.com/fateshelled/wit_node)にアクセスし、**for Humble**内のコードを上から順に実行
 
 ### (2) Usage
-- IMUをPCに接続し、確認する
+- IMUをPCに接続後、以下のコマンドで確認<br>
 `lsusb`
-- aaa
+- アクセス制限の解除<br>
+/etc/sysctl.dに**dmesg.conf**ファイルを作成し、ファイル内に以下の内容を記述<br>
+kernel.dmesg_restrict=0
+以下のコマンドを実行し、アクセス制限を解除<br>
+`sudo /sbin/sysctl --system`
