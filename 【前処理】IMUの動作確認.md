@@ -17,7 +17,7 @@
 `sudo udevadm control --reload`  
 　<br>
 - ポートの検索<br>
-`dmesg | grep tt
+`dmesg | grep tty`  
 <img width="930" alt="Screenshot 2024-03-13 at 15 28 52" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/4f4600dc-036b-4d1f-8096-87ac742a6ee9">
   
 　<br> 
