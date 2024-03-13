@@ -1,6 +1,6 @@
 ## IMUの動作確認手順（ROS2 Humble）
-###　(1) Build
+### (1) Build
 [wit_node](https://github.com/fateshelled/wit_node)にアクセスし、**for Humble**内のコードを上から順に実行しbuildする。
 
-###　(2) Usage
+### (2) Usage
 
