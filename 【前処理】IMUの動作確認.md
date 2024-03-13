@@ -16,9 +16,9 @@
 `sudo apt remove brltty`<br>
 `sudo udevadm control --reload`  
 　<br>
-- ???
+- ???<br>
 `dmesg | grep tty`  
-- launch
+- launch<br>
 `sudo chmod 666 /dev/ttyUSB0`  
 `ros2 launch wit_node wit.launch.py`  
 ※rvizをしようする場合<br>
