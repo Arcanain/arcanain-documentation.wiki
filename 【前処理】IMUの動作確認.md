@@ -17,7 +17,7 @@
 `sudo udevadm control --reload`  
 　<br>
 - ???<br>
-`dmesg | grep tty` 
+`dmesg | grep tty`   
 　<br> 
 - 動作確認<br>
 `sudo chmod 666 /dev/ttyUSB0`  
