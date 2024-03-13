@@ -8,6 +8,6 @@
 - アクセス制限の解除<br>
 /etc/sysctl.dに**dmesg.conf**ファイルを作成し、ファイル内に以下の内容を記述<br>
 `kernel.dmesg_restrict=0`<br>
-　
+　<br>
 以下のコマンドを実行し、アクセス制限を解除<br>
 `sudo /sbin/sysctl --system`<br>
