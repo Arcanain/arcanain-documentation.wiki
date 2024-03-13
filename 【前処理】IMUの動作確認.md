@@ -5,3 +5,4 @@
 ### (2) Usage
 - IMUをPCに接続し、確認する
 `lsusb`
+- aaa
