@@ -4,7 +4,7 @@
 
 ### (2) Usage
 - IMUをPCに接続後、以下のコマンドで確認<br>
-`lsusb`
+`lsusb`  
 　<br>
 - アクセス制限の解除<br>
 /etc/sysctl.dに**dmesg.conf**ファイルを作成し、ファイル内に以下の内容を記述<br>
