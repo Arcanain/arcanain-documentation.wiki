@@ -4,6 +4,4 @@
 
 ### (2) Usage
 - IMUをPCに接続し、確認する
-'''cpp
-lsusb
-'''
+'lsusb'
