@@ -17,9 +17,11 @@
 `sudo udevadm control --reload`  
 　<br>
 - ???<br>
-`dmesg | grep tty`  
-- launch<br>
+`dmesg | grep tty` 
+　<br> 
+- 動作確認<br>
 `sudo chmod 666 /dev/ttyUSB0`  
+`source ~/ros2_ws/install/setup.bash`  
 `ros2 launch wit_node wit.launch.py`  
 ※rvizをしようする場合<br>
 `ros2 launch wit_node wit_visualize.launch.py`
