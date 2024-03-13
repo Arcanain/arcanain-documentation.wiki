@@ -11,3 +11,9 @@
 `kernel.dmesg_restrict=0`<br>
 以下のコマンドを実行し、アクセス制限を解除<br>
 `sudo /sbin/sysctl --system`<br>
+ <br>
+- 不必要なパッケージの削除([/dev/ttyUSB0ができない原因](https://qiita.com/74th/items/f46bccd67b2ed6fc867f))<br>
+以下のコマンドを実行し、不必要なパッケージを削除<br>
+`sudo apt remove brltty`  
+`sudo udevadm control --reload`  
+
