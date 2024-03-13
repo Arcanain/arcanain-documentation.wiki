@@ -28,5 +28,5 @@
 ※rvizをしようする場合<br>
 `ros2 launch wit_node wit_visualize.launch.py`  
  <br>
-IMUとrviz上での動きが連動していたら終了  
+IMUの動作がrviz上で反映されていることを確認   
 <img width="1361" alt="Screenshot 2024-03-13 at 15 33 26" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/9ded8518-c0bb-493c-972c-f1e8afee3734">
