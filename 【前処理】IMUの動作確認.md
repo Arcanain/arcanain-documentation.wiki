@@ -16,7 +16,7 @@
 `sudo apt remove brltty`<br>
 `sudo udevadm control --reload`  
 　<br>
-- ???<br>
+- ポートの検索<br>
 `dmesg | grep tty`   
 　<br> 
 - 動作確認<br>
