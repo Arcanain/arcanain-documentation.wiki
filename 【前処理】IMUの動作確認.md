@@ -7,7 +7,13 @@
 - IMUをPCに接続後、以下のコマンドで確認<br>
 `lsusb`  
 　<br>
-- アクセス制限の解除([dmesg のアクセス制限を外す方法](https://pyopyopyo.hatenablog.com/entry/2019/02/15/023159))<br>
+- アクセス権限の付与
+`sudo chmod 666 /dev/ttyUSB0`  
+　<br>
+**※下記のようなエラーが出た場合は(i)を実行 ** 
+<img width="752" alt="Screenshot 2024-03-14 at 14 35 11" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/3569e7a0-c13c-4776-bfb3-5bee220ae182">
+　<br>
+- (i)アクセス制限の解除([dmesg のアクセス制限を外す方法](https://pyopyopyo.hatenablog.com/entry/2019/02/15/023159))<br>
 /etc/sysctl.dに**dmesg.conf**ファイルを作成し、ファイル内に以下の内容を記述<br>
 `kernel.dmesg_restrict=0`<br>
 以下のコマンドを実行<br>
@@ -22,8 +28,7 @@
 <img width="930" alt="Screenshot 2024-03-13 at 15 28 52" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/4f4600dc-036b-4d1f-8096-87ac742a6ee9">
   
 　<br> 
-- 動作確認([wit_node](https://github.com/fateshelled/wit_node))<br>
-`sudo chmod 666 /dev/ttyUSB0`  
+- 動作確認([wit_node](https://github.com/fateshelled/wit_node))<br> 
 `source ~/ros2_ws/install/setup.bash`  
 `ros2 launch wit_node wit.launch.py`  
 ※rvizをしようする場合<br>
