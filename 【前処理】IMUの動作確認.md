@@ -7,7 +7,6 @@
 - **IMUをPCに接続後、以下のコマンドで確認**  
 `lsusb`  
   
-  
 - **ポートの検索**  
 `dmesg | grep tty`  
 
@@ -19,7 +18,6 @@
   
 (i)の実行後、接続できていることがわかる<img width="927" alt="Screenshot 2024-03-14 at 14 42 48" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/48e865c4-d349-4860-938a-8f13ee04f6ed">  
   
-  
 - **アクセス権限の付与**  
 `sudo chmod 666 /dev/ttyUSB0`  
   
@@ -30,7 +28,6 @@
  `kernel.dmesg_restrict=0`  
  以下のコマンドを実行  
  `sudo /sbin/sysctl --system`  
-  
   
 - **動作確認**([wit_node](https://github.com/fateshelled/wit_node))  
 `source ~/ros2_ws/install/setup.bash`  
