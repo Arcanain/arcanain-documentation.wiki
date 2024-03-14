@@ -7,23 +7,29 @@
 - IMUをPCに接続後、以下のコマンドで確認  
 `lsusb`  
   
+- ポートの検索  
+`dmesg | grep tty` 
+**※下のように接続されていない場合は(i)を実行**  
+<img width="920" alt="Screenshot 2024-03-14 at 14 42 30" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/0d953116-1ecb-48f9-82a3-ee97ab4a8bac">  
+  
+- brlttyというパッケージが妨害しているため、以下のコマンドを実行して削除([/dev/ttyUSB0ができない原因](https://qiita.com/74th/items/f46bccd67b2ed6fc867f))<br>
+`sudo apt remove brltty`  
+`sudo udevadm control --reload`  
+  
+(i)の実行後、接続できていることがわかる  
+<img width="927" alt="Screenshot 2024-03-14 at 14 42 48" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/48e865c4-d349-4860-938a-8f13ee04f6ed">
+
 - アクセス権限の付与
 `sudo chmod 666 /dev/ttyUSB0`  
-※下のようなエラーが出た場合は(i)を実行  
+※下のようなエラーが出た場合は(ii)を実行  
 <img width="752" alt="Screenshot 2024-03-14 at 14 35 11" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/3569e7a0-c13c-4776-bfb3-5bee220ae182">  
   
-- (i)アクセス制限の解除([dmesgのアクセス制限を外す方法](https://pyopyopyo.hatenablog.com/entry/2019/02/15/023159))  
+- (ii)アクセス制限の解除([dmesgのアクセス制限を外す方法](https://pyopyopyo.hatenablog.com/entry/2019/02/15/023159))  
   /etc/sysctl.dに**dmesg.conf**ファイルを作成し、ファイル内に以下の内容を記述    
   `kernel.dmesg_restrict=0`  
   以下のコマンドを実行  
   `sudo /sbin/sysctl --system`  
-　　
-- 不必要なパッケージの削除([/dev/ttyUSB0ができない原因](https://qiita.com/74th/items/f46bccd67b2ed6fc867f))<br>
-`sudo apt remove brltty`<br>
-`sudo udevadm control --reload`  
-　<br>
-- ポートの検索<br>
-`dmesg | grep tty`  
+  
 <img width="930" alt="Screenshot 2024-03-13 at 15 28 52" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/4f4600dc-036b-4d1f-8096-87ac742a6ee9">
   
 　<br> 
