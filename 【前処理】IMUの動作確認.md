@@ -1,7 +1,8 @@
 ## IMUの動作確認手順（ROS2 Humble）
 ### (1) Build
-[wit_node](https://github.com/fateshelled/wit_node)にアクセスし、**for Humble**内のコードを上から順に実行
-
+[wit_node](https://github.com/fateshelled/wit_node)にアクセスし、**for Humble**内のコードを上から順に実行  
+![Screenshot 2024-03-13 at 14 19 34](https://github.com/Arcanain/arcanain-documentation/assets/150788121/9bb59bbc-e3c6-4ff6-a458-58e321fa4631)
+  
 ### (2) Usage
 - IMUをPCに接続後、以下のコマンドで確認<br>
 `lsusb`  
