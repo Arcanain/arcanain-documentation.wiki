@@ -12,7 +12,7 @@
 
 ※下のように接続されていない場合は（i）を実行<img width="920" alt="Screenshot 2024-03-14 at 14 42 30" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/0d953116-1ecb-48f9-82a3-ee97ab4a8bac">  
   
-（i）brlttyというパッケージが妨害しているため、以下のコマンドを実行して削除([/dev/ttyUSB0ができない原因](https://qiita.com/74th/items/f46bccd67b2ed6fc867f))  
+（i）: brlttyというパッケージが妨害しているため、以下のコマンドを実行して削除([/dev/ttyUSB0ができない原因](https://qiita.com/74th/items/f46bccd67b2ed6fc867f))  
 `sudo apt remove brltty`  
 `sudo udevadm control --reload`  
   
@@ -23,7 +23,7 @@
   
 ※下のようなエラーが出た場合は（ii）を実行<img width="752" alt="Screenshot 2024-03-14 at 14 35 11" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/3569e7a0-c13c-4776-bfb3-5bee220ae182">  
   
-（ii）アクセス制限の解除([dmesgのアクセス制限を外す方法](https://pyopyopyo.hatenablog.com/entry/2019/02/15/023159))  
+（ii）: アクセス制限の解除([dmesgのアクセス制限を外す方法](https://pyopyopyo.hatenablog.com/entry/2019/02/15/023159))  
  /etc/sysctl.dに**dmesg.conf**ファイルを作成し、ファイル内に以下の内容を記述      
  `kernel.dmesg_restrict=0`  
  以下のコマンドを実行  
