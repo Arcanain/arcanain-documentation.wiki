@@ -4,20 +4,20 @@
 ![Screenshot 2024-03-13 at 14 19 34](https://github.com/Arcanain/arcanain-documentation/assets/150788121/9bb59bbc-e3c6-4ff6-a458-58e321fa4631)
   
 ### (2) Usage
-- IMUをPCに接続後、以下のコマンドで確認<br>
+- IMUをPCに接続後、以下のコマンドで確認  
 `lsusb`  
-　<br>
+  
 - アクセス権限の付与
 `sudo chmod 666 /dev/ttyUSB0`  
-　<br>
+  
 **※下記のようなエラーが出た場合は(i)を実行**  
 <img width="752" alt="Screenshot 2024-03-14 at 14 35 11" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/3569e7a0-c13c-4776-bfb3-5bee220ae182">  
-<br>
+  
 - アクセス制限の解除([dmesgのアクセス制限を外す方法](https://pyopyopyo.hatenablog.com/entry/2019/02/15/023159))  
-  /etc/sysctl.dに**dmesg.conf**ファイルを作成し、ファイル内に以下の内容を記述  
+  /etc/sysctl.dに**dmesg.conf**ファイルを作成し、ファイル内に以下の内容を記述    
   `kernel.dmesg_restrict=0`  
   以下のコマンドを実行  
-  `sudo /sbin/sysctl --system`
+  `sudo /sbin/sysctl --system`  
 　　
 - 不必要なパッケージの削除([/dev/ttyUSB0ができない原因](https://qiita.com/74th/items/f46bccd67b2ed6fc867f))<br>
 `sudo apt remove brltty`<br>
