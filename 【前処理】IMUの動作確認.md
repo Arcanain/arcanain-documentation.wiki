@@ -9,11 +9,10 @@
   
 - アクセス権限の付与
 `sudo chmod 666 /dev/ttyUSB0`  
-  
-**※下記のようなエラーが出た場合は(i)を実行**  
+※下のようなエラーが出た場合は(i)を実行  
 <img width="752" alt="Screenshot 2024-03-14 at 14 35 11" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/3569e7a0-c13c-4776-bfb3-5bee220ae182">  
   
-- アクセス制限の解除([dmesgのアクセス制限を外す方法](https://pyopyopyo.hatenablog.com/entry/2019/02/15/023159))  
+- (i)アクセス制限の解除([dmesgのアクセス制限を外す方法](https://pyopyopyo.hatenablog.com/entry/2019/02/15/023159))  
   /etc/sysctl.dに**dmesg.conf**ファイルを作成し、ファイル内に以下の内容を記述    
   `kernel.dmesg_restrict=0`  
   以下のコマンドを実行  
