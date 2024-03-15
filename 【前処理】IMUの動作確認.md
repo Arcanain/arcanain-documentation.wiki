@@ -10,24 +10,24 @@
 - **ポートの検索**  
 `dmesg | grep tty`  
 
-※下のように接続されていない場合は(i)を実行<img width="920" alt="Screenshot 2024-03-14 at 14 42 30" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/0d953116-1ecb-48f9-82a3-ee97ab4a8bac">  
+◯ dmesgが使えない場合は(i)を実行<img width="594" alt="Screenshot 2024-03-15 at 14 06 07 1" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/c7788827-3da2-4abb-bf87-62904122f071">  
   
-(i)：brlttyというパッケージが妨害しているため、以下のコマンドを実行して削除([/dev/ttyUSB0ができない原因](https://qiita.com/74th/items/f46bccd67b2ed6fc867f))  
-`sudo apt remove brltty`  
-`sudo udevadm control --reload`  
-  
-(i)の実行後、接続できていることがわかる<img width="927" alt="Screenshot 2024-03-14 at 14 42 48" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/48e865c4-d349-4860-938a-8f13ee04f6ed">  
-  
-- **アクセス権限の付与**  
-`sudo chmod 666 /dev/ttyUSB0`  
-  
-※下のようなエラーが出た場合は(ii)を実行<img width="752" alt="Screenshot 2024-03-14 at 14 35 11" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/3569e7a0-c13c-4776-bfb3-5bee220ae182">  
-  
-(ii)：アクセス制限の解除([dmesgのアクセス制限を外す方法](https://pyopyopyo.hatenablog.com/entry/2019/02/15/023159))  
+(i)：アクセス制限の解除([dmesgのアクセス制限を外す方法](https://pyopyopyo.hatenablog.com/entry/2019/02/15/023159))  
  /etc/sysctl.dに**dmesg.conf**ファイルを作成し、ファイル内に以下の内容を記述      
  `kernel.dmesg_restrict=0`  
  以下のコマンドを実行  
  `sudo /sbin/sysctl --system`  
+  
+◯ 下のようなエラーが出る場合は(ii)を実行<img width="927" alt="Screenshot 2024-03-14 at 14 42 48" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/48e865c4-d349-4860-938a-8f13ee04f6ed">  
+  
+(ii)：brlttyというパッケージが妨害しているため、以下のコマンドを実行して削除([/dev/ttyUSB0ができない原因](https://qiita.com/74th/items/f46bccd67b2ed6fc867f))  
+`sudo apt remove brltty`  
+`sudo udevadm control --reload`  
+  
+(ii)の実行後、接続できていることがわかる<img width="927" alt="Screenshot 2024-03-14 at 14 42 48" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/48e865c4-d349-4860-938a-8f13ee04f6ed">  
+  
+- **IMUの接続されているttyUSB0にアクセス権限を付与**  
+`sudo chmod 666 /dev/ttyUSB0`  
   
 - **動作確認**([wit_node](https://github.com/fateshelled/wit_node))  
 `source ~/ros2_ws/install/setup.bash`  
