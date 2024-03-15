@@ -10,7 +10,8 @@
 - **ポートの検索**  
 `dmesg | grep tty`  
 
-◯ dmesgが使えない場合は(i)を実行<img width="594" alt="Screenshot 2024-03-15 at 14 06 07 1" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/c7788827-3da2-4abb-bf87-62904122f071">  
+◯ dmesgが使えない場合は(i)を実行  
+<img width="594" alt="Screenshot 2024-03-15 at 14 06 07 1" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/c7788827-3da2-4abb-bf87-62904122f071">  
   
 (i)：アクセス制限の解除([dmesgのアクセス制限を外す方法](https://pyopyopyo.hatenablog.com/entry/2019/02/15/023159))  
  /etc/sysctl.dに**dmesg.conf**ファイルを作成し、ファイル内に以下の内容を記述      
@@ -18,7 +19,7 @@
  以下のコマンドを実行  
  `sudo /sbin/sysctl --system`  
   
-◯ 下のようなエラーが出る場合は(ii)を実行<img width="927" alt="Screenshot 2024-03-14 at 14 42 48" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/48e865c4-d349-4860-938a-8f13ee04f6ed">  
+◯ ポートに接続できない場合は(ii)を実行<img width="927" alt="Screenshot 2024-03-14 at 14 42 48" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/48e865c4-d349-4860-938a-8f13ee04f6ed">  
   
 (ii)：brlttyというパッケージが妨害しているため、以下のコマンドを実行して削除([/dev/ttyUSB0ができない原因](https://qiita.com/74th/items/f46bccd67b2ed6fc867f))  
 `sudo apt remove brltty`  
