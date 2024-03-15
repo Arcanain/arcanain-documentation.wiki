@@ -19,15 +19,15 @@
  以下のコマンドを実行  
  `sudo /sbin/sysctl --system`  
   
-◯ ポートに接続できない場合は(ii)を実行<img width="927" alt="Screenshot 2024-03-14 at 14 42 48" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/48e865c4-d349-4860-938a-8f13ee04f6ed">  
-  
+◯ ポートに接続できない場合は(ii)を実行  <img width="920" alt="Screenshot 2024-03-14 at 14 42 30" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/d4a5ba60-ae3b-47c8-aa3a-d8a6f9516eab">
+    
 (ii)：brlttyというパッケージが妨害しているため、以下のコマンドを実行して削除([/dev/ttyUSB0ができない原因](https://qiita.com/74th/items/f46bccd67b2ed6fc867f))  
 `sudo apt remove brltty`  
 `sudo udevadm control --reload`  
   
 (ii)の実行後、接続できていることがわかる<img width="927" alt="Screenshot 2024-03-14 at 14 42 48" src="https://github.com/Arcanain/arcanain-documentation/assets/150788121/48e865c4-d349-4860-938a-8f13ee04f6ed">  
   
-- **IMUの接続されているttyUSB0にアクセス権限を付与**  
+- **IMUが接続されているttyUSB0にアクセス権限を付与**  
 `sudo chmod 666 /dev/ttyUSB0`  
   
 - **動作確認**([wit_node](https://github.com/fateshelled/wit_node))  
