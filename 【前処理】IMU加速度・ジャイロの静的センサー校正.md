@@ -1,0 +1,1 @@
+https://www.macnica.co.jp/business/semiconductor/articles/analog_devices/140364/
